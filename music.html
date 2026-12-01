@@ -15,13 +15,42 @@
     border-radius: 8px;
     position: absolute;
     left: calc(50% - 400px);
-    top: calc(40% - 150px);
+    top: calc(20% - 150px);
     border-color: rgba(220, 249, 250, 0.5);
     border-style: solid;
     border-width: 1px;
 }
 
 .window1Contents {
+    height: 250px;
+    width: 790px;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(0, 0, 0, 0.7);
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 4px;
+    left: 4px;
+    align-self: center;
+}
+
+.window2Border {
+    height: 300px;
+    width: 800px;
+    background: linear-gradient(45deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(4px);
+    box-shadow: 5px 5px 50px;
+    border-radius: 8px;
+    position: absolute;
+    left: calc(50% - 400px);
+    top: calc(60% - 150px);
+    border-color: rgba(220, 249, 250, 0.5);
+    border-style: solid;
+    border-width: 1px;
+}
+
+.window2Contents {
     height: 250px;
     width: 790px;
     background-color: rgb(255, 255, 255);
@@ -45,10 +74,28 @@
       <img src="images/album.png" style="width: 250px; height: 250px;">
     </div>
     <div style="display: inline-block; width: 530px; vertical-align:top;">
-      <h2>OUT NOW: (don't) turn away</h2>
-      <p>My debut album has finally been released!</p>
-      <p>Stream and download the album for FREE!!!</p>
-      <a href="https://hyperfizzxp.bandcamp.com/album/dont-turn-away">Bandcamp</a> | <a href="https://soundcloud.com/hyperfizz-xp/sets/dont-turn-away">Soundcloud</a> | <a href="https://youtube.com/playlist?list=PLaOxKSBTaKtFzPx-2-dsAbtR6lIHh_wG4&si=aL0r_w40Rn_CFbbn">YouTube</a>
+      <h2>OUT NOW!!!! (don't) turn away</h2>
+      <p><a href="https://hyperfizzxp.bandcamp.com/album/dont-turn-away">Bandcamp</a></p>
+      <p><a href="https://soundcloud.com/hyperfizz-xp/sets/dont-turn-away">Soundcloud</p>
+      <p><a href="https://www.youtube.com/playlist?list=PLaOxKSBTaKtFzPx-2-dsAbtR6lIHh_wG4">YouTube</a>
+    </div>
+  </div>
+</div>
+
+<div class="window2Border">
+  <p class="windowTitle">Other stuff</p>
+  <div class="window2Contents">
+    <div style="display: inline-block;">
+      <img src="images/tuffcover.png" style="width: 250px; height: 250px;">
+    </div>
+    <div style="display: inline-block; width: 530px; vertical-align:top;">
+      <p>Been working on some like punk-ish song demoslop</p>
+      <p>Instrumental demo:
+      <audio controls><source src="audio/Instrumental Demo 1.mp3" type="audio/mpeg"></audio>
+      </p>
+      <p>DEmo... with VOCALS:
+      <audio controls><source src="audio/Eyes on the Eyeless - Demo.mp3" type="audio/mpeg"></audio>
+      </p>
     </div>
   </div>
 </div>

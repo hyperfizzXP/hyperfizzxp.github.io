@@ -6,20 +6,61 @@
 <link rel="stylesheet" href="styles.css">
 
 <style>
-body {
+p,a {
   color: white;
+}
+
+.window1Border {
+    height: 430px;
+    width: 700px;
+    background: linear-gradient(45deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(4px);
+    box-shadow: 5px 5px 50px;
+    border-radius: 8px;
+    position: absolute;
+    left: calc(50% - 350px);
+    top: calc(450px);
+    border-color: rgba(220, 249, 250, 0.5);
+    border-style: solid;
+    border-width: 1px;
+}
+
+.window1Contents {
+    height: 380px;
+    width: 690px;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(0, 0, 0, 0.7);
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 4px;
+    left: 4px;
+    align-self: center;
 }
 </style>
 </head>
 
 <body>
 
-<h1 style="font-size:60px; color:white"><center>Website Info</center></h1>
+<h1 style="font-size:60px; color:white"><center>INFOSLOP</center></h1>
 
-<p>This website was made entirely by me #programmer</p>
-<p>This website is primarily intended for desktop computers, and so some things may not look right on mobile devices.</p>
+<p>I hand crafted this website with blood, sweat, tears, and some more blood</p>
+<p>ZERO CLAUDE TOKENS SPENT. ZERO VIBES CODED. chatgpt? i hardly know him</p>
+<p>This website is primarily intended for desktop computers, and so some things may not look right on mobile devices. (translation: I SUCK AT CODING AND AM TOO LAZY TO FIX IT)</p>
 <p>If anything doesn't look right on mobile (e.g. text is cut off) try running the website in desktop mode.</p>
 <p>And, some dark mode extensions may prevent the background from being displayed</p>
+
+<div class="window1Border">
+  <p class="windowTitle">Advertisement</p>
+  <div class="window1Contents">
+    <center>
+      <h2 style="color:black">(ad) You will not believe what the two brothers did!</h2>
+      <video width="320" height="240" autoplay muted controls><source src="videos/advertlow.mp4" type="video/mp4"></video>
+      <p><a href="index.html">skip ad</a></p>
+    </center>
+  </div>
+</div>
 
 <div class="evilTaskbar">
   <div class="taskbar"></div>
